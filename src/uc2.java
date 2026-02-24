@@ -1,4 +1,4 @@
-public class OOPSBanner
+public class uc2
 {
 	public static void main()
 	{
