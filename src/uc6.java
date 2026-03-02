@@ -1,4 +1,4 @@
-public class OOPSBanner {
+public class uc6 {
 
     // Method to build O
     static String buildO(int row) {
